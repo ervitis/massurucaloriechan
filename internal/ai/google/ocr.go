@@ -78,7 +78,7 @@ Return ONLY this exact JSON (no markdown, no extra text):
 func (o *Request) Do(ctx context.Context) (*Response, error) {
 	resp, err := o.cli.cli.Models.GenerateContent(
 		ctx,
-		"gemini-2.5-flash",
+		"gemini-2.5-flash-lite",
 		o.contents,
 		nil,
 	)
